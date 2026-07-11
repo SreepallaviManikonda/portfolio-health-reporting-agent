@@ -1,0 +1,126 @@
+{
+  "project_name": "Project Plan B",
+  "source_file": "sample_data/Project_Plan_B.xlsx",
+  "report_date": "2026-07-11",
+  "project_manager": "Rajat Bothra",
+  "summary_fields": {
+    "Project Name": null,
+    "Project Manager": "Rajat Bothra",
+    "Project Start Date": "2026-02-11T00:00:00",
+    "Project End Date": "2026-10-09T00:00:00",
+    "Not Started": 175,
+    "In Progress": 35,
+    "Completed": 133,
+    "On Hold": 0,
+    "At Risk": "High",
+    "Project Stage": "Training Phase I",
+    "% Complete": 0.44,
+    "Schedule Health": "Red",
+    "Today's Date": "2026-07-02T00:00:00",
+    "Target Start Date": "#UNPARSEABLE",
+    "Target End Date": "#UNPARSEABLE",
+    "Schedule Delta": "#UNPARSEABLE",
+    "Duration": 170,
+    "Target Dates Variance": "#UNPARSEABLE",
+    "Schedule Variance": "#UNPARSEABLE",
+    "Project Status": "In Progress"
+  },
+  "task_count": 383,
+  "columns_detected": {
+    "task_name": "Task Name",
+    "status": "Status",
+    "pct_complete": "% Complete",
+    "start_date": "Start Date",
+    "end_date": "End Date",
+    "baseline_start": "Baseline Start Date",
+    "baseline_end": "Baseline End Date",
+    "schedule_health": "Schedule Health",
+    "at_risk": "At Risk?",
+    "on_hold": "On Hold?",
+    "not_applicable": "Not Applicable?",
+    "predecessors": "Predecessors",
+    "total_float": "Total Float",
+    "critical": "Critical ?",
+    "variance": "Variance2",
+    "status_comment": "Status Comment",
+    "comments": "Comments",
+    "owner": "Owner",
+    "level": "Ancestors",
+    "duration": "Duration",
+    "priority": "Priority"
+  },
+  "columns_missing": [],
+  "signals": {
+    "schedule": {
+      "available": true,
+      "score": 20.8,
+      "evidence": [
+        "Project is 18.5 points behind where elapsed time implies it should be (44.0% complete vs. an expected ~62.5%).",
+        "56 task(s) are past their end date without being marked complete (e.g. Training Phase I, Train The Trainer, Admin Training).",
+        "Tool-reported project Schedule Health flag: Red."
+      ],
+      "raw": {
+        "expected_pct_complete": 0.625,
+        "actual_pct_complete": 0.44,
+        "schedule_gap_pts": 18.5,
+        "overdue_task_count": 56,
+        "total_task_count": 383
+      }
+    },
+    "milestones": {
+      "available": true,
+      "score": 76.9,
+      "evidence": [
+        "14 of 91 milestones/phases are flagged Red or overdue: Zycus - UniSan S2P Implementation, Training Phase I, Hypercare Phase I, Configuration Validation & Documentation."
+      ],
+      "raw": {
+        "milestone_count": 91,
+        "milestones_behind": 14
+      }
+    },
+    "blockers": {
+      "available": true,
+      "score": 100.0,
+      "evidence": [
+        "No blocker language or risk flags detected in task-level data."
+      ],
+      "raw": {
+        "tasks_with_blocker_language": 0,
+        "on_hold_count": 0,
+        "at_risk_count": 0
+      }
+    },
+    "sentiment": {
+      "available": false,
+      "score": null,
+      "evidence": [
+        "No stakeholder comment log found (Comments sheet empty/absent)."
+      ],
+      "raw": {}
+    },
+    "budget": {
+      "available": false,
+      "score": null,
+      "evidence": [
+        "No budget/cost columns present in this project plan export."
+      ],
+      "raw": {}
+    }
+  },
+  "verdict": {
+    "rag": "Red",
+    "score": 60.6,
+    "weights_used": {
+      "schedule": 0.3,
+      "milestones": 0.25,
+      "blockers": 0.2
+    },
+    "overrides_applied": [
+      "Tool-reported At-Risk=High and Schedule Health=Red both present -> forced Red."
+    ]
+  },
+  "narrative": {
+    "text": "Project Plan B is off track and needs leadership attention this week, driven primarily by schedule (score 20.8/100).\n\n- (Schedule, 20.8/100) Project is 18.5 points behind where elapsed time implies it should be (44.0% complete vs. an expected ~62.5%).\n- (Milestones, 76.9/100) 14 of 91 milestones/phases are flagged Red or overdue: Zycus - UniSan S2P Implementation, Training Phase I, Hypercare Phase I, Configuration Validation & Documentation.\n- (Blockers, 100.0/100) No blocker language or risk flags detected in task-level data.\n- (Sentiment, no data) No stakeholder comment log found (Comments sheet empty/absent).\n- (Budget, no data) No budget/cost columns present in this project plan export.\n\nNeeds attention: Project is 18.5 points behind where elapsed time implies it should be (44.0% complete vs. an expected ~62.5%). Override rule applied: Tool-reported At-Risk=High and Schedule Health=Red both present -> forced Red.",
+    "source": "deterministic-template (no ANTHROPIC_API_KEY found)"
+  }
+}

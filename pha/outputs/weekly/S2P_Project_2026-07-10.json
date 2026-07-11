@@ -1,0 +1,134 @@
+{
+  "project_name": "S2P Project",
+  "source_file": "../sample_data/S2P_Project.xlsx",
+  "report_date": "2026-07-10",
+  "project_manager": "Aftab Hashambhai",
+  "summary_fields": {
+    "Project Name": null,
+    "Project Manager": "Aftab Hashambhai",
+    "Project Start Date": "2025-12-05T00:00:00",
+    "Project End Date": "2026-12-07T00:00:00",
+    "Not Started": 194,
+    "In Progress": 15,
+    "Completed": 255,
+    "On Hold": 3,
+    "At Risk": "High",
+    "Project Stage": "Configuration and Build phase",
+    "% Complete": 0.71,
+    "Schedule Health": "Green",
+    "Today's Date": "2026-07-02T00:00:00",
+    "Target Start Date": "#UNPARSEABLE",
+    "Target End Date": "#UNPARSEABLE",
+    "Schedule Delta": "#UNPARSEABLE",
+    "Duration": 262,
+    "Target Dates Variance": "#UNPARSEABLE",
+    "Schedule Variance": "#UNPARSEABLE",
+    "Project Status": "In Progress"
+  },
+  "task_count": 493,
+  "columns_detected": {
+    "task_name": "Task Name",
+    "status": "Status",
+    "pct_complete": "% Complete",
+    "start_date": "Start Date",
+    "end_date": "End Date",
+    "baseline_start": "Baseline Start",
+    "baseline_end": "Baseline Finish",
+    "schedule_health": "Schedule Health",
+    "task_rag": "RAG",
+    "at_risk": "At Risk?",
+    "on_hold": "On Hold?",
+    "not_applicable": "Not Applicable?",
+    "predecessors": "Predecessors",
+    "total_float": "Total Float",
+    "critical": "Critical ?",
+    "variance": "Variance",
+    "status_comment": "Status Comment",
+    "comments": "Comments",
+    "description": "Description",
+    "owner": "Owner",
+    "level": "Level",
+    "duration": "Duration",
+    "priority": "Priority"
+  },
+  "columns_missing": [],
+  "signals": {
+    "schedule": {
+      "available": true,
+      "score": 90.3,
+      "evidence": [
+        "Actual completion (71.0%) is in line with or ahead of the time-elapsed expectation (~59.1%).",
+        "24 task(s) are past their end date without being marked complete (e.g. Configuration and Build phase, Functional Confuguration on Staging System/ Setup, Update configurations based as per IAD (Solution Design) using agreed Commodity, Division Tree & Project Stages).",
+        "Tool-reported project Schedule Health flag: Green."
+      ],
+      "raw": {
+        "expected_pct_complete": 0.591,
+        "actual_pct_complete": 0.71,
+        "schedule_gap_pts": -11.9,
+        "overdue_task_count": 24,
+        "total_task_count": 493
+      }
+    },
+    "milestones": {
+      "available": true,
+      "score": 65.9,
+      "evidence": [
+        "5 of 22 milestones/phases are flagged Red or overdue: Configuration and Build phase, Production & Cutover, Hyper Care(Measure and Adoption) Solution, Phase 2 - P2P."
+      ],
+      "raw": {
+        "milestone_count": 22,
+        "milestones_behind": 5
+      }
+    },
+    "blockers": {
+      "available": true,
+      "score": 64.5,
+      "evidence": [
+        "1 task(s) contain blocker/risk language in comments, e.g. 'Working integrations demo for iSupplier & Overall integration summary and next steps discussion' (tbd).",
+        "3 task(s) are flagged On Hold.",
+        "4 task(s) are flagged At Risk."
+      ],
+      "raw": {
+        "tasks_with_blocker_language": 1,
+        "on_hold_count": 3,
+        "at_risk_count": 4
+      }
+    },
+    "sentiment": {
+      "available": true,
+      "score": 66.7,
+      "evidence": [
+        "9 stakeholder comment(s) logged this period; 2 read as negative/at-risk, 0 as positive/neutral-resolved.",
+        "Representative comment: \"Due to parallel phase 1 activities onsite workshop dates are impacted\""
+      ],
+      "raw": {
+        "total_comments": 9,
+        "negative_comments": 2,
+        "positive_comments": 0
+      }
+    },
+    "budget": {
+      "available": false,
+      "score": null,
+      "evidence": [
+        "No budget/cost columns present in this project plan export."
+      ],
+      "raw": {}
+    }
+  },
+  "verdict": {
+    "rag": "Amber",
+    "score": 73.8,
+    "weights_used": {
+      "schedule": 0.3,
+      "milestones": 0.25,
+      "blockers": 0.2,
+      "sentiment": 0.15
+    },
+    "overrides_applied": []
+  },
+  "narrative": {
+    "text": "S2P Project is showing early warning signs and needs PM attention, driven primarily by blockers (score 64.5/100).\n\n- (Blockers, 64.5/100) 1 task(s) contain blocker/risk language in comments, e.g. 'Working integrations demo for iSupplier & Overall integration summary and next steps discussion' (tbd).\n- (Milestones, 65.9/100) 5 of 22 milestones/phases are flagged Red or overdue: Configuration and Build phase, Production & Cutover, Hyper Care(Measure and Adoption) Solution, Phase 2 - P2P.\n- (Sentiment, 66.7/100) 9 stakeholder comment(s) logged this period; 2 read as negative/at-risk, 0 as positive/neutral-resolved.\n- (Schedule, 90.3/100) Actual completion (71.0%) is in line with or ahead of the time-elapsed expectation (~59.1%).\n- (Budget, no data) No budget/cost columns present in this project plan export.\n\nNeeds attention: 1 task(s) contain blocker/risk language in comments, e.g. 'Working integrations demo for iSupplier & Overall integration summary and next steps discussion' (tbd).",
+    "source": "deterministic-template (no ANTHROPIC_API_KEY found)"
+  }
+}

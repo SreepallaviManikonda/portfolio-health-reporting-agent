@@ -1,0 +1,16 @@
+[
+  {
+    "project": "Project Plan B",
+    "rag": "Red",
+    "score": 60.6,
+    "json": "outputs/weekly/Project_Plan_B_2026-07-11.json",
+    "md": "outputs/weekly/Project_Plan_B_2026-07-11.md"
+  },
+  {
+    "project": "S2P Project",
+    "rag": "Amber",
+    "score": 73.4,
+    "json": "outputs/weekly/S2P_Project_2026-07-11.json",
+    "md": "outputs/weekly/S2P_Project_2026-07-11.md"
+  }
+]

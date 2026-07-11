@@ -1,0 +1,7 @@
+openpyxl>=3.1
+# Optional, only needed for LLM-polished narratives (falls back to a deterministic
+# template automatically if this isn't installed or ANTHROPIC_API_KEY isn't set):
+anthropic>=0.34
+# Optional, only needed for `run_weekly.py --loop` (in-process weekly scheduling).
+# Not needed if you use OS-level cron / Task Scheduler instead (see run_weekly.py docstring):
+schedule>=1.2
